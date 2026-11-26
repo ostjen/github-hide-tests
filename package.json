@@ -1,0 +1,11 @@
+{
+  "name": "github-hide-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension that hides test files in GitHub pull requests so reviewers can focus on behavior.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "scripts/build.sh"
+  }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8957e5"/>
+      <stop offset="1" stop-color="#1f6feb"/>
+    </linearGradient>
+    <clipPath id="flask">
+      <path d="M50 22h28v6h-4v26l26 42a8 8 0 0 1-7 12H31a8 8 0 0 1-7-12l26-42V28h-4z"/>
+    </clipPath>
+    <mask id="cut">
+      <rect width="128" height="128" fill="#fff"/>
+      <line x1="20" y1="20" x2="108" y2="108" stroke="#000" stroke-width="22" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <g mask="url(#cut)">
+    <g clip-path="url(#flask)">
+      <rect x="0" y="74" width="128" height="60" fill="#3fb950"/>
+      <circle cx="46" cy="90" r="4" fill="#aff5b4"/>
+      <circle cx="40" cy="80" r="2.5" fill="#aff5b4"/>
+    </g>
+    <path d="M50 22h28v6h-4v26l26 42a8 8 0 0 1-7 12H31a8 8 0 0 1-7-12l26-42V28h-4z"
+          fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+  </g>
+  <line x1="20" y1="20" x2="108" y2="108" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+</svg>
